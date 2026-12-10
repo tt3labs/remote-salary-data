@@ -1,0 +1,41 @@
+month,level,slug,name_zh,name_en,parent,median_usd_month,p25_usd_month,p75_usd_month,median_change_pct
+2026-09,category,tech,技术开发,Engineering,,4750,4000,6375,0.0
+2026-09,category,product_design,产品设计,Product & Design,,5000,4063,6656,0.0
+2026-09,category,ops,运营/客服,Operations,,3000,2209,4025,-4.0
+2026-09,category,growth,市场增长,Growth & Marketing,,3500,2500,4500,-6.7
+2026-09,category,biz,商务/投资,Business,,3250,2000,5375,0.0
+2026-09,category,data_ai,数据/AI,Data & AI,,4922,3750,6125,-1.6
+2026-09,category,finance_hr_legal,财务/人力/法务,Finance / HR / Legal,,3500,2250,4500,7.7
+2026-09,all,all,全部,All,,4250,3000,6000,0.0
+2026-09,role,pm,产品经理,Product Manager,product_design,5776,4500,7000,5.0
+2026-09,role,software_dev,软件开发(前后端/全栈),Software Developer,tech,4500,3726,6000,0.0
+2026-09,role,marketing_growth,市场 / 增长,Marketing & Growth,growth,3625,2750,4400,-3.3
+2026-09,role,user_ops,用户 / 内容运营,User / Content Operations,ops,3250,2500,4500,-7.1
+2026-09,role,bd,BD 业务拓展,Business Development,biz,3250,2000,5300,0.0
+2026-10,all,all,全部,All,,4000,3000,6000,-5.9
+2026-10,category,tech,技术开发,Engineering,,4750,4000,6188,0.0
+2026-10,category,product_design,产品设计,Product & Design,,5000,3750,6500,0.0
+2026-10,category,ops,运营/客服,Operations,,3250,2250,4114,8.3
+2026-10,category,growth,市场增长,Growth & Marketing,,3750,2500,4896,7.1
+2026-10,category,biz,商务/投资,Business,,3000,2000,4850,-7.7
+2026-10,category,data_ai,数据/AI,Data & AI,,4862,3558,6250,-1.2
+2026-10,category,finance_hr_legal,财务/人力/法务,Finance / HR / Legal,,3500,2250,4750,0.0
+2026-10,role,pm,产品经理,Product Manager,product_design,5610,4494,7000,-2.9
+2026-10,role,software_dev,软件开发(前后端/全栈),Software Developer,tech,4500,3645,5992,0.0
+2026-10,role,marketing_growth,市场 / 增长,Marketing & Growth,growth,3750,2750,4500,3.4
+2026-10,role,user_ops,用户 / 内容运营,User / Content Operations,ops,3250,2500,4500,0.0
+2026-10,role,bd,BD 业务拓展,Business Development,biz,3125,2000,4213,-3.8
+2026-11,all,all,全部,All,,4000,2750,6000,0.0
+2026-11,category,tech,技术开发,Engineering,,5000,4000,6500,0.0
+2026-11,category,product_design,产品设计,Product & Design,,5000,3750,6500,-9.1
+2026-11,category,ops,运营/客服,Operations,,3250,2250,4000,-7.1
+2026-11,category,growth,市场增长,Growth & Marketing,,3500,2625,4937,0.0
+2026-11,category,biz,商务/投资,Business,,3250,2150,4000,0.0
+2026-11,category,data_ai,数据/AI,Data & AI,,6000,4000,7000,0.0
+2026-11,category,finance_hr_legal,财务/人力/法务,Finance / HR / Legal,,4000,2250,5437,14.3
+2026-11,role,pm,产品经理,Product Manager,product_design,5500,4500,7000,-2.0
+2026-11,role,software_dev,软件开发(前后端/全栈),Software Developer,tech,5000,4000,6375,2.6
+2026-11,role,marketing_growth,市场 / 增长,Marketing & Growth,growth,3625,2937,4594,0.0
+2026-11,role,user_ops,用户 / 内容运营,User / Content Operations,ops,3500,3000,4375,0.0
+2026-11,role,bd,BD 业务拓展,Business Development,biz,3125,2150,4000,-3.8
+2026-11,role,customer_service,客服,Customer Service,ops,2000,1350,3250,
